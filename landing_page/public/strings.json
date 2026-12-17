@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "title": "AppName - Download karo official app",
+    "description": "AppName ko official website ya official Telegram channel se safely download karo."
+  },
+  "brand": { "name": "AppName", "tagline": "Official Download Page" },
+  "nav": { "cta": "Download" },
+  "hero": {
+    "badge": "Latest version available",
+    "title_a": "Apni app download karo,",
+    "title_b": "sirf official source se.",
+    "subtitle": "Fast, safe aur verified. Neeche diye gaye do official links mein se kisi ek se download karo, koi fake ya third-party link use mat karo.",
+    "version_label": "Version",
+    "version": "1.0.0",
+    "size_label": "Size",
+    "size": "25 MB",
+    "platform_label": "Platform",
+    "platform": "Android"
+  },
+  "downloads": {
+    "official_site": {
+      "title": "Download from Official Site",
+      "hint": "Direct official website se",
+      "url": "https://example.com/download"
+    },
+    "telegram": {
+      "title": "Download from Telegram Channel",
+      "hint": "Official Telegram channel se",
+      "url": "https://t.me/your_channel"
+    }
+  },
+  "features": {
+    "title": "Official source kyun?",
+    "subtitle": "Sahi source se download karoge to app safe rahegi aur updates time pe milenge.",
+    "items": [
+      { "icon": "shield-check", "title": "100% Safe", "text": "Official links malware aur modified files se bache hue hain." },
+      { "icon": "zap", "title": "Fast Download", "text": "Seedha server se download, bina kisi redirect ke jhanjhat ke." },
+      { "icon": "bell", "title": "Instant Updates", "text": "Telegram channel par har naya update sabse pehle milta hai." },
+      { "icon": "badge-check", "title": "Verified Build", "text": "Har release original aur signed hota hai, ek dum trusted." }
+    ]
+  },
+  "steps": {
+    "title": "3 easy steps",
+    "items": [
+      { "title": "Source chuno", "text": "Official site ya Telegram channel, jo aapko easy lage." },
+      { "title": "File download karo", "text": "Download button dabao aur file save hone ka wait karo." },
+      { "title": "Install karke use karo", "text": "File kholo, install karo aur app ka maza lo." }
+    ]
+  },
+  "cta": {
+    "title": "Ready ho? Abhi download karo",
+    "subtitle": "Dono links official hain, jo pasand aaye wo chuno."
+  },
+  "footer": {
+    "note": "Sirf official links se download karo. Kisi aur source par bharosa mat karo.",
+    "rights": "All rights reserved."
+  },
+  "error": "Content load nahi ho paya. Page ko local server ya GitHub Pages par kholo."
+}
