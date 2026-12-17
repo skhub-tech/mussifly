@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AppName - Download</title>
+  <meta name="description" content="">
+  <meta name="theme-color" content="#070a14">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg" aria-hidden="true"><span class="orb o1"></span><span class="orb o2"></span><span class="orb o3"></span><span class="grid"></span></div>
+
+  <header class="nav">
+    <a class="brand" href="#top">
+      <span class="logo"><i class="ico" style="--i:url(public/icons/download.svg)"></i></span>
+      <span><b data-t="brand.name"></b><small data-t="brand.tagline"></small></span>
+    </a>
+    <a class="btn btn-sm" href="#get"><span data-t="nav.cta"></span></a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <span class="badge"><i class="dot"></i><span data-t="hero.badge"></span></span>
+        <h1><span data-t="hero.title_a"></span><br><em data-t="hero.title_b"></em></h1>
+        <p class="lead" data-t="hero.subtitle"></p>
+        <div class="actions" id="get">
+          <a class="btn btn-primary" data-href="downloads.official_site.url" target="_blank" rel="noopener">
+            <i class="ico lg" style="--i:url(public/icons/globe.svg)"></i>
+            <span><b data-t="downloads.official_site.title"></b><small data-t="downloads.official_site.hint"></small></span>
+            <i class="ico trail" style="--i:url(public/icons/download.svg)"></i>
+          </a>
+          <a class="btn btn-tg" data-href="downloads.telegram.url" target="_blank" rel="noopener">
+            <i class="ico lg" style="--i:url(public/icons/telegram.svg)"></i>
+            <span><b data-t="downloads.telegram.title"></b><small data-t="downloads.telegram.hint"></small></span>
+            <i class="ico trail" style="--i:url(public/icons/arrow-up-right.svg)"></i>
+          </a>
+        </div>
+        <ul class="meta">
+          <li><small data-t="hero.version_label"></small><b data-t="hero.version"></b></li>
+          <li><small data-t="hero.size_label"></small><b data-t="hero.size"></b></li>
+          <li><small data-t="hero.platform_label"></small><b data-t="hero.platform"></b></li>
+        </ul>
+      </div>
+
+      <div class="hero-visual reveal" aria-hidden="true">
+        <div class="phone">
+          <div class="notch"></div>
+          <div class="screen">
+            <div class="app-icon"><i class="ico xl" style="--i:url(public/icons/download.svg)"></i></div>
+            <b data-t="brand.name"></b>
+            <div class="bar"><span></span></div>
+            <div class="chips"><i class="ico" style="--i:url(public/icons/lock.svg)"></i><i class="ico" style="--i:url(public/icons/shield-check.svg)"></i><i class="ico" style="--i:url(public/icons/badge-check.svg)"></i></div>
+          </div>
+        </div>
+        <div class="float f1"><i class="ico" style="--i:url(public/icons/check.svg)"></i><span data-t="features.items.0.title"></span></div>
+        <div class="float f2"><i class="ico" style="--i:url(public/icons/zap.svg)"></i><span data-t="features.items.1.title"></span></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="head reveal"><h2 data-t="features.title"></h2><p data-t="features.subtitle"></p></div>
+      <div class="cards" id="features"></div>
+    </section>
+
+    <section class="section">
+      <div class="head reveal"><h2 data-t="steps.title"></h2></div>
+      <ol class="steps" id="steps"></ol>
+    </section>
+
+    <section class="section">
+      <div class="cta reveal">
+        <h2 data-t="cta.title"></h2>
+        <p data-t="cta.subtitle"></p>
+        <div class="actions center">
+          <a class="btn btn-primary" data-href="downloads.official_site.url" target="_blank" rel="noopener">
+            <i class="ico lg" style="--i:url(public/icons/globe.svg)"></i>
+            <span><b data-t="downloads.official_site.title"></b><small data-t="downloads.official_site.hint"></small></span>
+          </a>
+          <a class="btn btn-tg" data-href="downloads.telegram.url" target="_blank" rel="noopener">
+            <i class="ico lg" style="--i:url(public/icons/telegram.svg)"></i>
+            <span><b data-t="downloads.telegram.title"></b><small data-t="downloads.telegram.hint"></small></span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot"><p data-t="footer.note"></p><p><span id="year"></span> <span data-t="brand.name"></span>. <span data-t="footer.rights"></span></p></footer>
+  <div id="err" class="err" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>
