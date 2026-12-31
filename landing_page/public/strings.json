@@ -1,58 +1,58 @@
 {
   "meta": {
-    "title": "MuziFly - Download the Official App",
-    "description": "Download AppName safely from the official website or the official Telegram channel."
+    "title": "MuziFly v5.0.6 — Official Download",
+    "description": "Download MuziFly v5.0.6 safely from the official website or the verified @mussifly Telegram channel."
   },
-  "brand": { "name": "MuziFly", "tagline": "Official Download Page" },
+  "brand": { "name": "MuziFly", "tagline": "Official Download" },
   "nav": { "cta": "Download" },
   "hero": {
-    "badge": "Latest version available",
-    "title_a": "Download your app,",
-    "title_b": "from the official source only.",
-    "subtitle": "Fast, safe and verified. Pick either of the two official links below to download, and never use a fake or third-party link.",
+    "badge": "Stable Release · v5.0.6",
+    "title_a": "MuziFly v5.0.6,",
+    "title_b": "official download only.",
+    "subtitle": "Lock Screen Player, default 16:9 Landscape mode, upgraded Android Auto, and faster word-synced lyrics. Signed universal APK — safe & direct.",
     "version_label": "Version",
-    "version": "5.0.3",
+    "version": "5.0.6",
     "size_label": "Size",
-    "size": "50 MB",
+    "size": "42 MB",
     "platform_label": "Platform",
-    "platform": "Android"
+    "platform": "Android 7+"
   },
   "downloads": {
     "official_site": {
       "title": "Download from Official Site",
-      "hint": "Straight from the official website",
+      "hint": "mussifly.vercel.app · Signed APK",
       "url": "https://mussifly.vercel.app"
     },
     "telegram": {
-      "title": "Download from Telegram Channel",
-      "hint": "From the official Telegram channel",
-      "url": "https://t.me/mussifly/201"
+      "title": "Download from Telegram",
+      "hint": "@mussifly · Official Channel",
+      "url": "https://t.me/mussifly"
     }
   },
   "features": {
-    "title": "Why the official source?",
-    "subtitle": "Downloading from the right source keeps your app safe and your updates on time.",
+    "title": "Why download here?",
+    "subtitle": "Every release is built and signed directly from MuziFly source.",
     "items": [
-      { "icon": "shield-check", "title": "100% Safe", "text": "Official links are free from malware and modified files." },
-      { "icon": "zap", "title": "Fast Download", "text": "Download straight from the server, with no redirect hassle." },
-      { "icon": "bell", "title": "Instant Updates", "text": "Every new update lands on the Telegram channel first." },
-      { "icon": "badge-check", "title": "Verified Build", "text": "Every release is original and signed, fully trusted." }
+      { "icon": "shield-check", "title": "100% Verified", "text": "Untouched official builds signed with the MuziFly release key." },
+      { "icon": "zap", "title": "Direct Download", "text": "Grab the latest universal APK without shady redirects." },
+      { "icon": "bell", "title": "First on Telegram", "text": "New releases and changelogs post on @mussifly first." },
+      { "icon": "badge-check", "title": "42 MB Lean Build", "text": "Optimized release APK supporting ARM64 and ARM32 phones." }
     ]
   },
   "steps": {
-    "title": "3 easy steps",
+    "title": "Install in 3 steps",
     "items": [
-      { "title": "Choose a source", "text": "The official site or the Telegram channel, whichever is easier for you." },
-      { "title": "Download the file", "text": "Tap a download button and wait for the file to save." },
-      { "title": "Install and enjoy", "text": "Open the file, install it and start using the app." }
+      { "title": "Pick an official source", "text": "Use either the official website or the @mussifly Telegram channel." },
+      { "title": "Download the APK", "text": "Save the 42 MB signed universal MuziFly v5.0.6 installer." },
+      { "title": "Install & enjoy", "text": "Tap the file, update over your existing app, and start listening." }
     ]
   },
   "cta": {
-    "title": "Ready? Download now",
-    "subtitle": "Both links are official, so pick whichever you prefer."
+    "title": "Ready for v5.0.6?",
+    "subtitle": "Both links below are verified official MuziFly sources."
   },
   "footer": {
-    "note": "Download only from the official links. Do not trust any other source.",
+    "note": "Always download from official MuziFly links. Ignore third-party mirrors.",
     "rights": "All rights reserved."
   },
   "error": "Could not load the content. Open this page on a local server or GitHub Pages."

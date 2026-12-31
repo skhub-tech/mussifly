@@ -42,80 +42,41 @@
   --color-sidebar-ring: var(--sidebar-ring);
 }
 
-/* CHANGE VALUES FOR THEME */
-:root {
-  --radius: 0.75rem;
-  /* Dark Neon Theme Default */
-  --background: oklch(0.10 0.05 280);
-  /* Deep dark purple/black */
-  --foreground: oklch(0.98 0 0);
-  --card: oklch(0.15 0.05 280 / 0.6);
-  /* Glassy card */
-  --card-foreground: oklch(0.98 0 0);
-  --popover: oklch(0.15 0.05 280 / 0.9);
-  --popover-foreground: oklch(0.98 0 0);
-  --primary: oklch(0.65 0.25 260);
-  /* Neon Blue */
-  --primary-foreground: oklch(1 0 0);
-  --secondary: oklch(0.65 0.25 310);
-  /* Neon Purple */
-  --secondary-foreground: oklch(1 0 0);
-  --muted: oklch(0.25 0.05 280);
-  --muted-foreground: oklch(0.7 0.05 280);
-  --accent: oklch(0.65 0.25 310);
-  --accent-foreground: oklch(1 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(1 0 0 / 0.15);
-  --input: oklch(1 0 0 / 0.15);
-  --ring: oklch(0.65 0.25 260);
-  --chart-1: oklch(0.646 0.222 41.116);
-  --chart-2: oklch(0.6 0.118 184.704);
-  --chart-3: oklch(0.398 0.07 227.392);
-  --chart-4: oklch(0.828 0.189 84.429);
-  --chart-5: oklch(0.769 0.188 70.08);
-  --sidebar: oklch(0.15 0.05 280);
-  --sidebar-foreground: oklch(0.98 0 0);
-  --sidebar-primary: oklch(0.65 0.25 260);
-  --sidebar-primary-foreground: oklch(1 0 0);
-  --sidebar-accent: oklch(0.25 0.05 280);
-  --sidebar-accent-foreground: oklch(0.98 0 0);
-  --sidebar-border: oklch(1 0 0 / 0.1);
-  --sidebar-ring: oklch(0.65 0.25 260);
-}
-
+/* MuziFly Obsidian + Crimson Liquid Glass Tokens */
+:root,
 .dark {
-  /* Same as root since we want dark mode by default for this app */
-  --background: oklch(0.10 0.05 280);
-  --foreground: oklch(0.98 0 0);
-  --card: oklch(0.15 0.05 280 / 0.6);
-  --card-foreground: oklch(0.98 0 0);
-  --popover: oklch(0.15 0.05 280 / 0.9);
-  --popover-foreground: oklch(0.98 0 0);
-  --primary: oklch(0.65 0.25 260);
-  --primary-foreground: oklch(1 0 0);
-  --secondary: oklch(0.65 0.25 310);
-  --secondary-foreground: oklch(1 0 0);
-  --muted: oklch(0.25 0.05 280);
-  --muted-foreground: oklch(0.7 0.05 280);
-  --accent: oklch(0.65 0.25 310);
-  --accent-foreground: oklch(1 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(1 0 0 / 0.15);
-  --input: oklch(1 0 0 / 0.15);
-  --ring: oklch(0.65 0.25 260);
-  --chart-1: oklch(0.646 0.222 41.116);
-  --chart-2: oklch(0.6 0.118 184.704);
-  --chart-3: oklch(0.398 0.07 227.392);
-  --chart-4: oklch(0.828 0.189 84.429);
-  --chart-5: oklch(0.769 0.188 70.08);
-  --sidebar: oklch(0.15 0.05 280);
-  --sidebar-foreground: oklch(0.98 0 0);
-  --sidebar-primary: oklch(0.65 0.25 260);
-  --sidebar-primary-foreground: oklch(1 0 0);
-  --sidebar-accent: oklch(0.25 0.05 280);
-  --sidebar-accent-foreground: oklch(0.98 0 0);
-  --sidebar-border: oklch(1 0 0 / 0.1);
-  --sidebar-ring: oklch(0.65 0.25 260);
+  --radius: 0.875rem;
+  --background: #070709;
+  --foreground: #f7f7f9;
+  --card: rgba(255, 255, 255, 0.045);
+  --card-foreground: #f7f7f9;
+  --popover: rgba(14, 14, 18, 0.94);
+  --popover-foreground: #f7f7f9;
+  --primary: #fa233b;
+  --primary-foreground: #ffffff;
+  --secondary: #ff4d63;
+  --secondary-foreground: #ffffff;
+  --muted: rgba(255, 255, 255, 0.07);
+  --muted-foreground: rgba(255, 255, 255, 0.62);
+  --accent: rgba(250, 35, 59, 0.14);
+  --accent-foreground: #ff5c72;
+  --destructive: #ef4444;
+  --border: rgba(255, 255, 255, 0.11);
+  --input: rgba(255, 255, 255, 0.14);
+  --ring: rgba(250, 35, 59, 0.65);
+  --chart-1: #fa233b;
+  --chart-2: #ff6b7e;
+  --chart-3: #d98d4a;
+  --chart-4: #a3a3ad;
+  --chart-5: #52525b;
+  --sidebar: #0c0c10;
+  --sidebar-foreground: #f7f7f9;
+  --sidebar-primary: #fa233b;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: rgba(255, 255, 255, 0.06);
+  --sidebar-accent-foreground: #f7f7f9;
+  --sidebar-border: rgba(255, 255, 255, 0.1);
+  --sidebar-ring: rgba(250, 35, 59, 0.65);
 }
 
 @layer base {
@@ -123,11 +84,19 @@
     @apply border-border outline-ring/50;
   }
 
+  html {
+    scroll-behavior: smooth;
+    background-color: #070709;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", system-ui, sans-serif;
+  }
+
   body {
-    @apply bg-background text-foreground antialiased selection:bg-primary/30 selection:text-primary-foreground;
+    @apply bg-background text-foreground antialiased selection:bg-primary/30 selection:text-white;
+    background-color: #070709;
     background-image:
-      radial-gradient(circle at 15% 50%, oklch(0.65 0.25 260 / 0.15), transparent 25%),
-      radial-gradient(circle at 85% 30%, oklch(0.65 0.25 310 / 0.15), transparent 25%);
+      radial-gradient(960px 680px at 78% 12%, rgba(168, 28, 42, 0.24), transparent 68%),
+      radial-gradient(720px 520px at 14% 28%, rgba(250, 35, 59, 0.09), transparent 65%),
+      radial-gradient(680px 560px at 50% 96%, rgba(154, 102, 52, 0.10), transparent 68%);
     background-attachment: fixed;
   }
 
@@ -137,24 +106,43 @@
   }
 }
 
-/* Glassmorphism Utilities */
+/* Liquid Glass Surface Utilities */
 @layer components {
   .glass-panel {
-    @apply bg-white/5 backdrop-blur-xl border border-white/10 shadow-xl;
+    background: linear-gradient(155deg, rgba(255, 255, 255, 0.068) 0%, rgba(255, 255, 255, 0.025) 100%);
+    backdrop-filter: blur(26px) saturate(145%);
+    -webkit-backdrop-filter: blur(26px) saturate(145%);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.16);
   }
 
   .glass-card {
-    @apply bg-white/5 backdrop-blur-md border border-white/10 shadow-lg hover:bg-white/10 transition-all duration-300;
+    background: linear-gradient(155deg, rgba(255, 255, 255, 0.06) 0%, rgba(255, 255, 255, 0.022) 100%);
+    backdrop-filter: blur(22px) saturate(135%);
+    -webkit-backdrop-filter: blur(22px) saturate(135%);
+    border: 1px solid rgba(255, 255, 255, 0.11);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+    transition: transform 0.28s ease, border-color 0.28s ease, background 0.28s ease;
   }
 
-  .text-glow {
-    text-shadow: 0 0 20px currentColor;
+  .glass-card:hover {
+    border-color: rgba(255, 255, 255, 0.20);
+    background: linear-gradient(155deg, rgba(255, 255, 255, 0.085) 0%, rgba(255, 255, 255, 0.032) 100%);
+  }
+
+  .phone-frame {
+    border-radius: 2.5rem;
+    padding: 9px;
+    background: linear-gradient(155deg, #3a3a40 0%, #151518 38%, #0d0d10 74%, #2b2b30 100%);
+    box-shadow:
+      0 42px 96px rgba(0, 0, 0, 0.78),
+      inset 0 0 0 1px rgba(255, 255, 255, 0.18),
+      inset 0 2px 3px rgba(255, 255, 255, 0.14);
   }
 }
 
-/* ⛔ Remove "Powered by Vly.ai" Floating Badge Completely */
+/* Remove floating Vly.ai badge if injected */
 @layer components {
-
   a[href*="vly.ai"],
   div[class*="vly"],
   button[href*="vly.ai"],

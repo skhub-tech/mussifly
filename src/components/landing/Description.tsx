@@ -2,27 +2,27 @@ import { motion } from "framer-motion";
 
 export function Description() {
   return (
-    <section className="py-24 bg-black/20 backdrop-blur-sm">
-      <div className="container mx-auto px-4">
-        <motion.div 
-          initial={{ opacity: 0, y: 40 }}
+    <section className="py-16 md:py-24">
+      <div className="container mx-auto max-w-5xl px-5 sm:px-8">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-100px" }}
-          transition={{ duration: 0.8 }}
-          className="max-w-4xl mx-auto glass-panel p-8 md:p-12 rounded-3xl"
+          viewport={{ once: true }}
+          transition={{ duration: 0.5 }}
+          className="glass-panel rounded-[32px] p-8 sm:p-12"
         >
-          <h2 className="text-3xl font-bold mb-6 text-center bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary">
-            The Future of Mobile Audio
+          <p className="text-[12px] font-semibold uppercase tracking-[0.16em] text-[#FF4D63] mb-3">
+            Audio Engineering
+          </p>
+          <h2 className="text-3xl sm:text-4xl font-bold tracking-[-0.03em] text-white mb-6">
+            The future of mobile audio on Android.
           </h2>
-          <div className="space-y-6 text-lg text-muted-foreground leading-relaxed">
+          <div className="space-y-5 text-[16px] sm:text-[17px] text-white/64 leading-relaxed">
             <p>
-              <strong className="text-white">Musifly</strong> is not just another music player; it is an AI-powered audio ecosystem designed for audiophiles and casual listeners alike. Built with a cutting-edge audio engine, Musifly delivers <span className="text-primary">Ultra HD sound quality</span> that breathes new life into your favorite tracks. Whether you are streaming from the cloud or listening offline, our adaptive technology ensures the perfect listening experience every time.
+              <strong className="text-white font-semibold">MuziFly</strong> (formerly Mussifly) is crafted for listeners who care about how their music sounds and feels. Stream cleanly with dynamic range buffering, smooth EQ-aware Automix transitions, and high-res Bluetooth codec awareness including LDAC, aptX Lossless, and LHDC.
             </p>
             <p>
-              At the core of Musifly is our proprietary <span className="text-secondary">AI Bass Boost technology</span>, which analyzes your music in real-time to enhance depth and clarity without distortion. Combined with three professional-grade equalizers and seamless cloud synchronization, your music library travels with you, sounding better than ever before.
-            </p>
-            <p>
-              Experience the freedom of choice with our dual UI enginesâ€”switch between a classic Spotify-inspired layout or a modern, visual-first interface. With features like a sleep timer, crossfade playback, and smart lyrics integration, Musifly is the only music player you will ever need on your Android device.
+              From the frosted Lock Screen player to the default 16:9 landscape layout and upgraded Android Auto support, every surface stays fast, dark, and distraction-free — with true offline caching and one-tap Music folder exports whenever you want your tracks saved locally.
             </p>
           </div>
         </motion.div>

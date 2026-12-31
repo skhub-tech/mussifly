@@ -38,8 +38,9 @@
         }
     },
     "screenshots": {
-        "left": "/screenshot-left.jpg",
-        "right": "/screenshot-right.jpg",
-        "center": "/screenshot-center.jpg"
+        "left": "/showcase/lockscreen.jpg",
+        "right": "/showcase/lyrics.jpg",
+        "center": "/showcase/player.jpg",
+        "landscape": "/showcase/landscape.jpg"
     }
 }

@@ -4,95 +4,100 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
-import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
-import { MessageCircle } from "lucide-react";
+import { Send } from "lucide-react";
 import strings from "@/config/strings.json";
 
 const faqs = [
   {
     question: "Why was Mussifly rebranded to MuziFly?",
-    answer: "Mussifly has officially and professionally rebranded to MuziFly! This update gives the app a sleeker, more modern identity while keeping everything you love identical: unlimited streaming, lossless audio, seamless cloud sync, and an ad-free music experience with no data loss.",
+    answer:
+      "Mussifly has officially rebranded to MuziFly for a cleaner, more modern identity while keeping unlimited streaming, synced lyrics, offline downloads, and your listening experience intact.",
   },
   {
     question: "Is MuziFly free to use?",
-    answer: "Yes! MuziFly offers a robust free version with all essential features. We also offer a Premium tier for ad-free listening and exclusive themes.",
+    answer:
+      "Yes. MuziFly is free to download and use with all core playback, lyrics, Automix, Lock Screen, and Android Auto features included.",
   },
   {
-    question: "Who is the developer of Muzifly (formerly Mussifly)?",
-    answer: "The developer of Muzifly (formerly Mussifly) is Sahitya Kanojiya. He is the founder, creator, and lead developer of the Muzifly music app. You can follow his official projects and source code on GitHub at https://github.com/skhub-tech.",
+    question: "Who is the developer of MuziFly (formerly Mussifly)?",
+    answer:
+      "MuziFly (formerly Mussifly) is created and developed by Sahitya Kanojiya. Follow official updates on GitHub at https://github.com/skhub-tech or on Telegram at @mussifly.",
   },
   {
     question: "Does it support offline playback?",
-    answer: "Absolutely. You can download your favorite songs and playlists for offline listening, perfect for when you're on the go without data.",
+    answer:
+      "Yes. Tracks are cached cleanly for instant offline playback, and you can export downloaded songs straight to your device's Music folder.",
   },
   {
     question: "Which audio formats are supported?",
-    answer: "MuziFly supports all major audio formats including MP3, FLAC, WAV, AAC, and OGG, ensuring high-fidelity playback for all your files.",
+    answer:
+      "MuziFly supports MP3, Opus, AAC, FLAC, WAV, OGG, and Dolby Atmos (AC-4 / E-AC-3 JOC) where your device decoder supports them.",
   },
   {
-    question: "How does the Cloud Sync work?",
-    answer: "Simply sign in with your account, and your playlists, favorites, and settings will automatically sync across all your Android devices.",
+    question: "Where should I download official updates?",
+    answer:
+      "Always download from this official website or the verified @mussifly Telegram channel to get signed, untouched builds.",
   },
 ];
 
 export function FAQ() {
   return (
-    <section className="py-24">
-      <div className="container mx-auto px-4 max-w-3xl">
+    <section className="py-20 md:py-24">
+      <div className="container mx-auto px-5 sm:px-8 max-w-3xl">
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 0, y: 16 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
+          transition={{ duration: 0.5 }}
           className="text-center mb-12"
         >
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">Frequently Asked Questions</h2>
-          <p className="text-muted-foreground">
-            Got questions? We've got answers.
+          <p className="text-[12px] font-semibold uppercase tracking-[0.16em] text-[#FF4D63] mb-3">
+            Support
           </p>
+          <h2 className="text-3xl sm:text-4xl font-bold tracking-[-0.03em] text-white mb-3">
+            Frequently Asked Questions
+          </h2>
+          <p className="text-white/58">Quick answers about MuziFly v5.0.6.</p>
         </motion.div>
 
-        <Accordion type="single" collapsible className="w-full space-y-4">
+        <Accordion type="single" collapsible className="w-full space-y-3">
           {faqs.map((faq, index) => (
-            <motion.div
-              key={index}
-              initial={{ opacity: 0, x: -20 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: index * 0.1, duration: 0.5 }}
+            <AccordionItem
+              key={faq.question}
+              value={`item-${index}`}
+              className="glass-card px-6 rounded-2xl border-none"
             >
-              <AccordionItem value={`item-${index}`} className="glass-card px-6 rounded-xl border-none">
-                <AccordionTrigger className="text-lg font-medium hover:text-primary transition-colors text-left">
-                  {faq.question}
-                </AccordionTrigger>
-                <AccordionContent className="text-muted-foreground text-base pb-4">
-                  {faq.answer}
-                </AccordionContent>
-              </AccordionItem>
-            </motion.div>
+              <AccordionTrigger className="text-[16px] font-semibold text-white hover:text-[#FF4D63] hover:no-underline transition-colors text-left py-5">
+                {faq.question}
+              </AccordionTrigger>
+              <AccordionContent className="text-white/62 text-[15px] leading-relaxed pb-5">
+                {faq.answer}
+              </AccordionContent>
+            </AccordionItem>
           ))}
         </Accordion>
 
         <motion.div
-          initial={{ opacity: 0, scale: 0.9 }}
-          whileInView={{ opacity: 1, scale: 1 }}
+          initial={{ opacity: 0, y: 16 }}
+          whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          transition={{ delay: 0.4, duration: 0.5 }}
-          className="mt-16 text-center glass-panel p-8 rounded-2xl"
+          transition={{ duration: 0.5 }}
+          className="mt-14 glass-panel p-8 rounded-[28px] text-center"
         >
-          <h3 className="text-xl font-bold mb-4">Still have questions?</h3>
-          <div className="flex justify-center">
-            <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
-              <Button
-                className="gap-2 bg-[#0088cc] hover:bg-[#0077b5] text-white border-none text-lg px-8 h-12"
-                onClick={() => window.open(strings.social.telegram, "_blank")}
-              >
-                <MessageCircle className="w-5 h-5" />
-                Join Our Telegram
-              </Button>
-            </motion.div>
-          </div>
+          <h3 className="text-xl font-bold text-white mb-2">Need help or early builds?</h3>
+          <p className="text-[15px] text-white/58 mb-6">
+            Join the official community channel for release notes and support.
+          </p>
+          <a
+            href={strings.social.telegram}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center justify-center gap-2 h-12 px-7 rounded-full bg-[#FA233B] hover:bg-[#ff364d] text-white font-semibold text-[14px] transition-colors shadow-[0_10px_28px_rgba(250,35,59,0.32)]"
+          >
+            <Send className="w-4 h-4" />
+            Join @mussifly on Telegram
+          </a>
         </motion.div>
       </div>
     </section>
