@@ -1,9 +1,9 @@
 {
-  "latest_version_code": 40,
-  "latest_version_name": "5.0.5",
+  "latest_version_code": 41,
+  "latest_version_name": "5.0.6",
   "is_direct_apk": false,
 
-  "update_title": "New Update V5.0.5",
+  "update_title": "New Update V5.0.6",
   "update_description": "✨ What's New in MuziFly\n\n* 🔒 New Lock Screen Player: Full-screen frosted glass lock screen experience with live controls, synced lyrics, flashlight shortcut, MuziFly quick-launch button, and smooth instant unlock back to the app.\n* 📱 Default 16:9 Landscape Player: Rotating your phone or using a tablet now opens a two-column landscape player with live mesh backdrop, square artwork or video stage, and seamless switching between Player, Lyrics, and Queue.\n* 🚗 Enhanced Android Auto Experience: Sharp square-cropped artwork delivery, grid and list browsing with section headers, in-car search support, Start Radio action, and flicker-free queue updates.\n* 🎤 Faster & More Reliable Synced Lyrics: Fixed YouTube Music timed lyrics parsing, prevented failed lookups from getting stuck permanently, deduplicated concurrent fetches into a single fast lookup, and improved concurrency so lyrics load cleanly across songs.\n* 🎚️ Smarter Automix & Audio Upgrades: Planner-driven EQ-aware transitions, Smart Track Buffering option, live Bluetooth high-res codec suggestion (LDAC / aptX Lossless / LHDC), and Dolby Atmos AC-4 format tagging.\n* ⚡ Performance & Stability Fixes: Fixed Queue sheet crashes when toggling shuffle and Liquid Glass layout bugs, eliminated Home Feed rendering stalls for significantly lower memory usage, and updated InnerTubeX for smoother streaming.",
 
   "download_url": "https://skhub-tech.github.io/mussifly/landing_page/index.html",
